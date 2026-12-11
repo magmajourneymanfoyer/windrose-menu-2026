@@ -1,0 +1,15 @@
+{
+  "build": "t65x-6fb750",
+  "stack": [
+    "rust",
+    "python",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 183,
+  "rev": "7rq2-0825"
+}
