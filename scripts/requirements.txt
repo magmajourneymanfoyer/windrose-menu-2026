@@ -1,0 +1,4 @@
+# runtime pins for windrose-menu-2026 (t65x-6fb750)
+click>=8,<9
+tomli; python_version < '3.11'
+# 9gkm-102c
