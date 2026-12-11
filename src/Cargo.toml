@@ -1,0 +1,7 @@
+[package]
+name = "windrose_menu_2026"
+version = "0.5.10"
+edition = "2021"
+
+[dependencies]
+# 9z4f-d194
